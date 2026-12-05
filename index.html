@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aditya Taksande | Technical Program Manager & Product Manager</title>
+<meta name="description" content="AI-forward Technical Product/Program Manager in FinTech and InsurTech. 5+ years shipping roadmaps for platforms serving 10M+ users.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F5F6F8; --card:#FFFFFF; --ink:#101B2D; --body:#3A465A; --muted:#6B778C;
+  --line:#E1E5EC; --blue:#2447F5; --blue-soft:#E8ECFF; --amber:#B4540A; --amber-soft:#FDEFDF;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Public Sans',system-ui,sans-serif;background:var(--paper);color:var(--body);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+
+.page{max-width:1180px;margin:0 auto;padding:48px 32px 80px;display:grid;grid-template-columns:320px 1fr;gap:64px;align-items:start}
+
+/* Profile rail */
+.rail{position:sticky;top:48px}
+.avatar{width:64px;height:64px;border-radius:16px;background:var(--ink);color:#fff;display:grid;place-items:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:24px;margin-bottom:24px}
+.rail h1{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:2.7rem;line-height:1;letter-spacing:-.03em;color:var(--ink);margin-bottom:12px}
+.role{font-size:16px;font-weight:500;color:var(--ink);margin-bottom:6px}
+.sub{font-size:14px;color:var(--muted);margin-bottom:24px}
+.avail{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;color:var(--ink);background:var(--card);border:1px solid var(--line);padding:6px 12px;border-radius:99px;margin-bottom:24px}
+.avail i{width:8px;height:8px;border-radius:50%;background:#1FA76A;box-shadow:0 0 0 3px #D5F2E4}
+.btns{display:flex;flex-direction:column;gap:10px;margin-bottom:28px}
+.btn{display:flex;justify-content:center;align-items:center;gap:8px;padding:12px 18px;border-radius:10px;font-weight:600;font-size:14px;transition:transform .15s,background .15s}
+.btn.primary{background:var(--blue);color:#fff}
+.btn.primary:hover{background:#1A38D6}
+.btn.ghost{background:var(--card);border:1px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--ink)}
+.contact li{display:flex;gap:10px;font-size:14px;padding:8px 0;border-top:1px solid var(--line)}
+.contact span{color:var(--muted);min-width:64px}
+.contact a:hover{color:var(--blue)}
+.toc{margin-top:28px;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;font-weight:500}
+.toc a{color:var(--muted)}
+.toc a:hover{color:var(--blue)}
+
+/* Content */
+main section{margin-bottom:64px}
+h2{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:1.65rem;letter-spacing:-.02em;color:var(--ink);margin-bottom:24px}
+.lede{font-size:1.2rem;line-height:1.6;color:var(--ink);max-width:62ch;margin-bottom:16px}
+.lede b{font-weight:600;background:linear-gradient(transparent 62%,#C9D3FF 62%)}
+.copy{max-width:66ch}
+
+/* Impact rows */
+.impact{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.impact li{display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:center;padding:20px 28px;border-top:1px solid var(--line)}
+.impact li:first-child{border-top:0}
+.impact strong{font-family:'Bricolage Grotesque',sans-serif;font-size:2.2rem;font-weight:800;letter-spacing:-.03em;color:var(--blue);line-height:1}
+.impact span{font-size:15px}
+
+/* Experience */
+.job{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;margin-bottom:20px}
+.job-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;margin-bottom:4px}
+.job h3{font-family:'Bricolage Grotesque',sans-serif;font-size:1.2rem;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+.when{font-size:13px;font-weight:600;color:var(--muted);white-space:nowrap}
+.org{font-size:14px;color:var(--muted);margin-bottom:16px}
+.pts li{position:relative;padding-left:20px;margin-bottom:10px;font-size:15px}
+.pts li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:2px;background:var(--blue)}
+.pts b{color:var(--ink);font-weight:600}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:var(--amber);background:var(--amber-soft);padding:2px 8px;border-radius:6px;margin-right:6px}
+.role-block{padding-top:22px;margin-top:22px;border-top:1px solid var(--line)}
+.role-block:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.role-block h4{font-size:16px;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;margin-bottom:12px}
+.role-block h4 .when{font-weight:500}
+.path{font-size:13px;color:var(--muted);margin-bottom:20px}
+
+/* AI band */
+.ai{background:var(--ink);color:#C9D1E0;border-radius:16px;padding:32px}
+.ai h2{color:#fff;margin-bottom:8px}
+.ai>p{max-width:60ch;margin-bottom:24px}
+.ai-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ai-grid div{border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:18px}
+.ai-grid h3{color:#fff;font-size:15px;font-weight:600;margin-bottom:6px}
+.ai-grid p{font-size:14px;line-height:1.55}
+.ai .chips{margin-top:22px}
+.ai .chip{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.14);color:#fff}
+
+/* Skills */
+.skills{display:grid;gap:12px}
+.skill{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.skill h3{font-size:14px;font-weight:600;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:13px;padding:5px 12px;background:var(--card);border:1px solid var(--line);border-radius:8px;color:var(--body)}
+.chip.hot{background:var(--blue-soft);border-color:#C9D3FF;color:#1A33B8;font-weight:500}
+
+/* Education */
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.edu .job{margin:0}
+.edu h3{margin-bottom:4px}
+
+footer{grid-column:1/-1;border-top:1px solid var(--line);padding-top:24px;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+@media(max-width:960px){
+  .page{grid-template-columns:1fr;gap:40px;padding:32px 20px 56px}
+  .rail{position:static}
+  .btns{flex-direction:row;flex-wrap:wrap}
+  .btn{flex:1 1 150px}
+  .ai-grid,.edu{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .impact li,.skill{grid-template-columns:1fr;gap:8px}
+  .rail h1{font-size:2.3rem}
+  .job,.ai{padding:22px}
+}
+@media print{
+  .rail{position:static}.btns,.toc,.avail{display:none}
+  .page{grid-template-columns:240px 1fr;gap:32px;padding:0}
+  .job,.impact,.ai{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <aside class="rail">
+    <div class="avatar" aria-hidden="true">AT</div>
+    <h1>Aditya Taksande</h1>
+    <p class="role">Technical Program Manager and Product Manager</p>
+    <p class="sub">FinTech, InsurTech and AI-driven platforms</p>
+    <p class="avail"><i></i>Open to new opportunities</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:taksandeaditya@gmail.com">Email me</a>
+      <a class="btn ghost" href="Aditya_Taksande_Resume.pdf" download>Download resume (PDF)</a>
+      <a class="btn ghost" href="https://linkedin.com/in/adityataksande" target="_blank" rel="noopener">View LinkedIn</a>
+    </div>
+    <ul class="contact">
+      <li><span>Email</span><a href="mailto:taksandeaditya@gmail.com">taksandeaditya@gmail.com</a></li>
+      <li><span>Phone</span><a href="tel:+919325239184">+91 93252 39184</a></li>
+      <li><span>Location</span>Mumbai, Maharashtra</li>
+    </ul>
+    <nav class="toc" aria-label="Sections">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#ai">AI work</a><a href="#skills">Skills</a><a href="#education">Education</a>
+    </nav>
+  </aside>
+
+  <main>
+    <section id="about">
+      <p class="lede">AI-forward product and program manager with 5+ years of turning ambiguous, cross-functional problems into <b>shipped roadmaps for platforms serving 10M+ users</b>.</p>
+      <p class="copy">I architected a generative-AI automation layer on AWS Bedrock that cut turnaround time 30% and removed ₹1.2 crore a year in processing costs. I use Claude, ChatGPT and Microsoft Copilot across the product lifecycle, always with human review and compliance sign-off. I have led teams of up to 25 through ambiguity, launch and scale.</p>
+    </section>
+
+    <section aria-label="Impact at a glance">
+      <ul class="impact">
+        <li><strong>₹1.2 Cr</strong><span>Yearly manual-processing cost eliminated with an AI automation layer on AWS Bedrock</span></li>
+        <li><strong>30%</strong><span>Faster customer servicing turnaround across 5 high-volume journeys</span></li>
+        <li><strong>40%</strong><span>Less executive reporting overhead through governance frameworks and dashboards</span></li>
+        <li><strong>25+</strong><span>People led across engineering, QA, business and vendor teams</span></li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <article class="job">
+        <div class="job-head"><h3>Digital Product Manager (Product Owner)</h3><span class="when">Jan 2026 to present</span></div>
+        <p class="org">SBI Funds Management Limited, Mumbai</p>
+        <ul class="pts">
+          <li>Cut backlog debt <b>35% in 3 months</b> by owning the roadmap and delivery for the Darpan and Kiosk investor platforms across 2 business verticals, with 100% of releases tied to quarterly OKRs.</li>
+          <li><span class="tag">AI</span>Run an AI-augmented workflow with Claude, ChatGPT and Copilot to synthesise stakeholder input, draft PRDs, stress-test edge cases and generate test scenarios, with human review and compliance sign-off on every artifact.</li>
+          <li>Saved <b>120+ engineering hours</b> and prevented 3 critical integration regressions by assessing upstream and downstream impact on 15+ feature proposals per quarter.</li>
+          <li>Ended requirement-ambiguity escalations for 4 straight sprints by writing <b>80+ epics and user stories</b> with full acceptance criteria, using prompt-engineered templates.</li>
+          <li><span class="tag">AI</span>Prototype AI investor-experience ideas (smart support, personalised insights, document and query summarisation) to validate value before build, within regulatory and privacy guardrails.</li>
+          <li>Cut stakeholder reporting overhead <b>40%</b> and moved C-suite decisions from weekly to real-time with risk registers, resource plans, executive dashboards and AI-generated status summaries.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head"><h3>ICICI Prudential Life Insurance</h3><span class="when">Sep 2021 to Dec 2025</span></div>
+        <p class="org">Mumbai</p>
+        <p class="path">Four promotions in four years: Associate Project Manager, Project Manager, Product Manager I, Product Manager II</p>
+
+        <div class="role-block">
+          <h4>Product Manager, Insurance Technology (Manager II)<span class="when">Apr 2025 to Dec 2025</span></h4>
+          <ul class="pts">
+            <li><span class="tag">AI</span>Cut customer servicing TAT <b>30%</b> and eliminated about <b>₹1.2 crore a year</b> in manual-processing costs by architecting a generative-AI layer on AWS Bedrock across 5 service journeys.</li>
+            <li><span class="tag">AI</span>Led LLM use-case design end to end: prompt engineering, intent classification, document and email summarisation, accuracy and hallucination evaluation, and human-in-the-loop fallbacks aligned with IRDAI and data-privacy rules.</li>
+            <li>Used Claude, ChatGPT and Copilot to speed up BRDs, solution-design reviews, test cases and vendor specifications across 4 vendor teams.</li>
+            <li>Delivered the <b>CRM and Policy Administration System (Life Asia) integration</b> on time and within 2% of budget.</li>
+            <li>Enabled CFO-level cost planning at <b>90% forecast accuracy</b> with Level-of-Effort estimates for 20+ features.</li>
+          </ul>
+        </div>
+
+        <div class="role-block">
+          <h4>Product Manager, CRM and Digital Transformation (Manager I)<span class="when">Apr 2023 to Mar 2025</span></h4>
+          <ul class="pts">
+            <li>Drove a <b>25% lift in first-contact resolution</b> across IVR, chatbot, WhatsApp and email by owning the omnichannel CRM roadmap and redesigning 12 customer journeys.</li>
+            <li>Scaled an AWS cloud migration and enterprise CRM integration for a <b>10M+ policyholder platform</b>, defining security requirements and milestones across 6 departments.</li>
+            <li>Lifted sprint velocity 20% in 6 months for a 25-person cross-functional team as Scrum lead.</li>
+          </ul>
+        </div>
+
+        <div class="role-block">
+          <h4>Project Manager, CRM Delivery (Assistant Manager)<span class="when">Apr 2022 to Mar 2023</span></h4>
+          <ul class="pts">
+            <li>Cut production escalations <b>40%</b> and mean-time-to-detect 60% with structured RCA protocols and automated alerting across 3 CRM workstreams.</li>
+            <li>Reached <b>100% IRDAI audit-readiness</b> in 90 days by running the IGMS 2.0 regulatory integration across 4 internal systems.</li>
+          </ul>
+        </div>
+
+        <div class="role-block">
+          <h4>Associate Project Manager, Business Analysis<span class="when">Sep 2021 to Mar 2022</span></h4>
+          <ul class="pts">
+            <li>Sped up delivery turnaround <b>20%</b> by mapping dependencies across bug-fix, enhancement, SIT and UAT cycles, removing 3 recurring cross-team blockers.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section id="ai">
+      <div class="ai">
+        <h2>How I work with AI</h2>
+        <p>AI is part of my daily product workflow and part of what I ship. Humans stay accountable for every decision.</p>
+        <div class="ai-grid">
+          <div><h3>Build with it</h3><p>LLM use-case design on AWS Bedrock: intent classification, summarisation, evaluation and guardrails.</p></div>
+          <div><h3>Run discovery with it</h3><p>PRDs, edge-case stress tests, test scenarios, BRDs and impact mapping, accelerated with Claude, ChatGPT and Copilot.</p></div>
+          <div><h3>Keep it safe</h3><p>Human-in-the-loop fallbacks, hallucination checks, IRDAI and data-privacy alignment.</p></div>
+        </div>
+        <div class="chips">
+          <span class="chip">Claude</span><span class="chip">ChatGPT</span><span class="chip">Microsoft Copilot</span><span class="chip">Perplexity</span><span class="chip">Cursor / GitHub Copilot</span><span class="chip">AWS Bedrock</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill"><h3>AI and GenAI</h3><div class="chips"><span class="chip hot">Prompt engineering</span><span class="chip hot">LLM evaluation</span><span class="chip hot">Agentic workflows</span><span class="chip hot">AI-assisted prototyping</span><span class="chip hot">Responsible AI and data governance</span><span class="chip hot">AI-assisted documentation</span></div></div>
+        <div class="skill"><h3>Program and product</h3><div class="chips"><span class="chip">Technical roadmapping</span><span class="chip">Solution design</span><span class="chip">Agile / Scrum</span><span class="chip">Backlog management</span><span class="chip">Sprint planning</span><span class="chip">OKRs and KPIs</span><span class="chip">Risk, change and scope</span><span class="chip">Go-to-market programs</span><span class="chip">Requirements gathering</span><span class="chip">UAT / SIT</span></div></div>
+        <div class="skill"><h3>Technical and tools</h3><div class="chips"><span class="chip">REST API integration</span><span class="chip">Cloud migration</span><span class="chip">AI/ML automation</span><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">SDLC</span><span class="chip">Life Asia / Group Asia</span><span class="chip">Jira</span><span class="chip">Confluence</span><span class="chip">Executive dashboards</span><span class="chip">RCA</span></div></div>
+        <div class="skill"><h3>Domain and compliance</h3><div class="chips"><span class="chip">FinTech</span><span class="chip">InsurTech</span><span class="chip">Digital payments</span><span class="chip">Omnichannel CX</span><span class="chip">IRDAI compliance</span><span class="chip">IGMS 2.0</span></div></div>
+        <div class="skill"><h3>Leadership</h3><div class="chips"><span class="chip">Cross-functional leadership (25+)</span><span class="chip">Stakeholder communication</span><span class="chip">Vendor management</span><span class="chip">Mentoring</span></div></div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education and research</h2>
+      <div class="edu">
+        <div class="job"><h3>B.E., Computer Engineering</h3><p class="org">St. Vincent Pallotti College of Engineering, Nagpur, 2021</p></div>
+        <div class="job"><h3>Radar Vision: Weather Forecasting Using CNN-LSTM</h3><p class="org">Published in IJCRT, Jan 2022. Presented at ICCAE 2021, Goa.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>Aditya Taksande, Mumbai</span><a href="mailto:taksandeaditya@gmail.com">taksandeaditya@gmail.com</a></footer>
+</div>
+</body>
+</html>
